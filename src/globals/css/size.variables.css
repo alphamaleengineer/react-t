@@ -1,0 +1,8 @@
+:root {
+  --main-header-height: 72px;
+  --footer-height: 96px;
+
+  @media screen and (width <= 480px) {
+    --main-header-height: 48px;
+  }
+}

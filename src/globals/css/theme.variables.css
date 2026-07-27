@@ -1,0 +1,38 @@
+/* Semantic theme tokens (override per theme) */
+:root {
+  --app-background: var(--g6);
+  --dark-background: color-mix(in srgb, var(--g2) 5%, var(--g7));
+  --light-background: var(--g7);
+  --extra-light-background: var(--g7);
+  --bright-text: var(--g1);
+  --text: color-mix(in srgb, var(--g1) 85%, var(--g7));
+  --faded-text: var(--g4);
+  --header-background: var(--g7);
+  --scrollbar-thumb: var(--g5);
+  --scrollbar-track: var(--g6);
+  --light-shadow: color-mix(in srgb, var(--g1) 10%, var(--t));
+
+  &::selection {
+    color: var(--g7);
+    background-color: var(--p4);
+  }
+}
+
+html[data-theme='dark'] {
+  --app-background: var(--g2);
+  --light-background: var(--g3);
+  --extra-light-background: var(--g3);
+  --dark-background: color-mix(in srgb, var(--g7) 7%, var(--g1));
+  --bright-text: var(--g7);
+  --text: color-mix(in srgb, var(--g7) 75%, var(--g1));
+  --faded-text: var(--g4);
+  --header-background: var(--g3);
+  --scrollbar-thumb: var(--g4);
+  --scrollbar-track: var(--g2);
+  --light-shadow: color-mix(in srgb, var(--g4) 10%, var(--t));
+
+  &::selection {
+    color: var(--g7);
+    background-color: var(--s4);
+  }
+}

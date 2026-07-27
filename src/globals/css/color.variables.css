@@ -1,0 +1,39 @@
+:root {
+  /* Gray scale */
+  --g7: #fff;
+  --g6: #f7f7f7;
+  --g5: #e0e0e0;
+  --g4: #808080;
+  --g3: #151515;
+  --g2: #111;
+  --g1: #000;
+
+  /* Transparent */
+  --t: transparent;
+  --tw: color-mix(in srgb, var(--g7) 15%, var(--t));
+  --tb: color-mix(in srgb, var(--g1) 15%, var(--t));
+
+  /* Status */
+  --e: #f30024;
+  --w: #f39200;
+  --i: #00a0d5;
+  --s: #00d547;
+
+  /* Primary */
+  --p7: #d7ceff;
+  --p6: #b59cff;
+  --p5: #9064ff;
+  --p4: #8c00ff;
+  --p3: #6800be;
+  --p2: #500092;
+  --p1: #33015d;
+
+  /* Secondary */
+  --s7: #ffccbe;
+  --s6: #ff9172;
+  --s5: #ff683e;
+  --s4: #ff3700;
+  --s3: #b92800;
+  --s2: #821c00;
+  --s1: #581300;
+}

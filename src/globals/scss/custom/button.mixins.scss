@@ -1,0 +1,70 @@
+@use 'font.mixins' as *;
+
+@mixin base-button {
+  width: max-content;
+  height: max-content;
+}
+
+@mixin lg-size {
+  padding: 12px 24px;
+
+  @include base-button;
+  @include T65;
+}
+
+@mixin md-size {
+  padding: 10px 20px;
+
+  @include base-button;
+  @include T65;
+}
+
+@mixin sm-size {
+  padding: 8px 16px;
+
+  @include base-button;
+  @include T75;
+}
+
+@mixin primary {
+  color: var(--g7);
+  background-color: var(--p4);
+  border: 1px solid var(--p4);
+  transition: all 0.25s ease-in-out;
+
+  &:hover {
+    background-color: var(--p5);
+    border: 1px solid var(--p5);
+  }
+
+  &:active {
+    background-color: var(--p3);
+  }
+}
+
+@mixin secondary {
+  color: var(--g7);
+  background-color: var(--s4);
+  border: 1px solid var(--s4);
+  transition: all 0.25s ease-in-out;
+
+  &:hover {
+    background-color: var(--s5);
+    border: 1px solid var(--s5);
+  }
+
+  &:active {
+    background-color: var(--s3);
+  }
+}
+
+@mixin outline {
+  color: var(--p4);
+  background-color: var(--g7);
+  border: 1px solid var(--p4);
+  transition: all 0.25s ease-in-out;
+
+  &:hover {
+    background-color: var(--g6);
+  }
+}
