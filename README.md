@@ -6,9 +6,10 @@
 
 - React 19 + TypeScript + Vite + Bun
 - TanStack Router (file-based) + TanStack Query + Axios
+- Zustand
 - shadcn/ui + Tailwind CSS (только для shadcn)
 - SCSS modules + CSS variables (глобальные стили)
-- Vitest + Testing Library
+- Bun test + RTL + Playwright
 - oxlint + Prettier + Stylelint
 
 ## Алиас
@@ -27,6 +28,7 @@ bun install
 bun dev
 bun run build
 bun test
+bun run test:e2e
 bun run lint
 bun run stylelint
 bun run format
@@ -48,10 +50,17 @@ src/
   hooks/
   routes/           # TanStack Router (file-based)
   shadcnui/         # Компоненты shadcn
-  store/
+  store/            # Zustand
   translations/
   types/
 ```
+
+## Тесты
+
+- Unit/component: `bun test` (Bun + RTL), setup в `src/test/`
+- E2E: `bun run test:e2e` (Playwright), спеки в `e2e/`
+
+Первый раз для Playwright: `bunx playwright install`
 
 ## shadcn
 
