@@ -62,7 +62,7 @@ src/
 
 Первый раз для Playwright: `bunx playwright install`
 
-## shadcn
+## shadcnui
 
 ```bash
 bunx shadcn@latest add <component>
